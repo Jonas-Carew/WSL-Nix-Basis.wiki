@@ -4,13 +4,11 @@ This wiki has info on every feature included in this basis, as well as places to
 
 ## Starting Points
 
-- [Utilities and Aliases to use]()
+- [Utilities and Aliases to use](Key-Utilities-and-Aliases)
 
 - [Setting up SSH keys for github]()
 
 - [Setting up the Oregon State University module]()
-
-
 
 ## All Features
 

@@ -6,7 +6,7 @@ This wiki has info on every feature included in this basis, as well as places to
 
 - [Utilities and Aliases to use](Key-Utilities-and-Aliases)
 
-- [Setting up SSH keys for github]()
+- [Setting up the GitHub module]()
 
 - [Setting up the Oregon State University module]()
 
@@ -26,7 +26,7 @@ This wiki has info on every feature included in this basis, as well as places to
 
 ### Neovim
 
-- [Using Neovim]()
+- [Using N    eovim](Using-Neovim)
 
 - [Neovim Plugins]()
 
@@ -69,3 +69,5 @@ This wiki has info on every feature included in this basis, as well as places to
 - [ripgrep]()
 
 - [cloc]()
+
+- [say-fortune]()

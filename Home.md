@@ -1,4 +1,4 @@
-# Welcome to the WSL-Nix-Basis wiki!
+# Welcome to the WSL-Nix-Basis wiki! (WIP)
 
 This wiki has info on every feature included in this basis, as well as places to start learning the different utilities and aliases. It also has guides on how to setup user-oriented utilities, such as ones involving SSH keys. Several starting points are listed below, as well as a list of all pages arranged by type.
 
